@@ -1,0 +1,102 @@
+/* css/bottom-nav.css */
+.bottom-nav {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    gap: 4px;
+    min-width: 320px;
+    max-width: 95vw;
+    height: 52px;
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    width: fit-content;
+    box-sizing: border-box;
+}
+
+.dark .bottom-nav {
+    background-color: var(--card);
+    border-color: var(--border);
+}
+
+.bottom-nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    padding: 8px 12px;
+    border-radius: 9999px;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+    position: relative;
+    height: 40px;
+    min-width: 44px;
+    box-sizing: border-box;
+    cursor: pointer;
+    background-color: transparent;
+    color: var(--muted-foreground);
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+}
+
+.bottom-nav-item:hover {
+    background-color: var(--muted);
+}
+
+.bottom-nav-item.active {
+    background-color: color-mix(in srgb, var(--primary) 15%, transparent);
+    color: var(--primary);
+    gap: 8px;
+}
+
+.dark .bottom-nav-item.active {
+    background-color: color-mix(in srgb, var(--primary) 15%, transparent);
+}
+
+.bottom-nav-item svg {
+    transition: color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.bottom-nav-label-container {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    max-width: 72px;
+    width: 0px;
+    opacity: 0;
+    transition: width 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.2s ease;
+}
+
+.bottom-nav-item.active .bottom-nav-label-container {
+    width: 72px;
+    opacity: 1;
+}
+
+.bottom-nav-label {
+    font-weight: 500;
+    font-size: 13px;
+    white-space: nowrap;
+    user-select: none;
+    transition: opacity 0.2s ease;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.9;
+    opacity: 0;
+}
+
+.bottom-nav-item.active .bottom-nav-label {
+    opacity: 1;
+    color: var(--primary);
+}
+
+/* Ensure body has padding at bottom so content isn't hidden behind the nav */
+body {
+    padding-bottom: 80px !important;
+}

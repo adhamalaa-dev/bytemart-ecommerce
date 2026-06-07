@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="home-page">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="home.html"><img src="/data/Images/logo0.png" alt="ByteMart"></a>
+        </div>
+        <div class="nav-links">
+
+            <button onclick="window.location.href='home.html'">
+                Home
+            </button>
+            <button onclick="window.location.href='cart.html'">
+                Cart (<span id="cartCount">0</span>)
+            </button>
+
+            <button onclick="window.location.href='favorites.html'">
+                Favorites
+            </button>
+
+            <button onclick="window.location.href='profile.html'">
+                Profile
+            </button>
+
+            <label class="switch" title="Toggle Dark Mode">
+                <input type="checkbox" id="themeToggle">
+                <span class="slider round"></span>
+            </label>
+            <span id="userLocation" style="font-size: 13px; opacity: 0.75; white-space: nowrap;">...</span>
+
+        </div>
+    </nav>
+
+    <header class="home-header" style="text-align: center;">
+        <div class="header-top" style="justify-content: center; border-bottom: none; margin-bottom: 0;">
+            <h2>About ByteMart</h2>
+        </div>
+    </header>
+
+    <div class="container" style="max-width: 800px; margin: 40px auto; text-align: left;">
+        <div
+            style="display: flex; flex-direction: column; gap: 20px; font-size: 16px; line-height: 1.6; color: var(--foreground);">
+            <p>
+                Welcome to <strong>ByteMart</strong>! We are your premier destination for everyday lifestyle essentials,
+                catering to fashion enthusiasts, tech lovers, and everyday shoppers.
+            </p>
+            <p>
+                Founded with a passion for quality and convenience, ByteMart offers a curated selection of premium electronics,
+                stunning jewelery, and the latest trends in men's and women's clothing. Our mission is to make
+                high-quality lifestyle products accessible to everyone at competitive prices.
+            </p>
+
+            <h3 style="margin-top: 20px; border-bottom: 1px solid var(--border); padding-bottom: 10px;">Why Choose Us?
+            </h3>
+            <ul style="padding-left: 20px; display: flex; flex-direction: column; gap: 10px;">
+                <li><strong>Premium Quality:</strong> Every product we sell is 100% authentic and comes with a full
+                    manufacturer's warranty.</li>
+                <li><strong>Competitive Pricing:</strong> We work directly with distributors to ensure you get the best
+                    tech deals on the market.</li>
+                <li><strong>Fast Shipping:</strong> Order today, and get your items delivered securely to your doorstep
+                    in record time.</li>
+                <li><strong>Dedicated Support:</strong> Our team is available 24/7 to help you choose the right
+                    products for your needs.</li>
+            </ul>
+
+            <h3 style="margin-top: 20px; border-bottom: 1px solid var(--border); padding-bottom: 10px;">Our Vision</h3>
+            <p>
+                We believe that great products empower people to live their best lives. At ByteMart, we don't just sell
+                items; we provide the quality and style you need to express yourself and explore the future.
+            </p>
+
+        </div>
+    </div>
+
+    <script src="/js/storage.js"></script>
+    <script src="/js/cart.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/geo.js"></script>
+
+    <script src="/js/about.js"></script>
+    <footer class="site-footer">
+        <span>© 2025 ByteMart. All rights reserved.</span>
+        <a href="about.html">About Us</a>
+    </footer>
+
+    <script src="/js/bottom-nav.js"></script>
+</body>
+
+</html>

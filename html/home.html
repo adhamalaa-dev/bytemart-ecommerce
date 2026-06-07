@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="home-page">
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="home.html"><img src="/data/Images/logo.png" alt="ByteMart"></a>
+        </div>
+
+        <div class="nav-search">
+            <input type="text" id="searchInput" placeholder="Search products...">
+        </div>
+
+        <div class="nav-links">
+
+            <label class="switch" title="Toggle Dark Mode">
+                <input type="checkbox" id="themeToggle">
+                <span class="slider round"></span>
+            </label>
+
+            <span id="userLocation" style="font-size: 13px; opacity: 0.75; white-space: nowrap;">...</span>
+
+        </div>
+
+    </nav>
+
+    <header class="home-header">
+        <div class="header-top">
+            <h2>Recently Viewed</h2>
+        </div>
+        <div id="recentContainer"></div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+            <div class="filters">
+                <button data-category="all">All</button>
+                <button data-category="electronics">Electronics</button>
+                <button data-category="jewelery">Jewelery</button>
+                <button data-category="men's clothing">Men's Clothing</button>
+                <button data-category="women's clothing">Women's Clothing</button>
+            </div>
+            <select id="sortSelect">
+                <option value="default">Sort by: Default</option>
+                <option value="priceLow">Price: Low to High</option>
+                <option value="priceHigh">Price: High to Low</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </div>
+    </header>
+
+    <div id="productsContainer"></div>
+
+    <script src="/data/products.js"></script>
+
+    <script src="/js/storage.js"></script>
+    <script src="/js/cookie.js"></script>
+    <script src="/js/search.js"></script>
+    <script src="/js/filter.js"></script>
+    <script src="/js/favorite.js"></script>
+    <script src="/js/cart.js"></script>
+
+    <script src="/js/home.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/geo.js"></script>
+    <footer class="site-footer">
+        <span>© 2025 ByteMart. All rights reserved.</span>
+        <a href="about.html">About Us</a>
+    </footer>
+
+    <script src="/js/bottom-nav.js"></script>
+</body>
+
+</html>

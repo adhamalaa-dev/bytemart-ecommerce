@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+    <div class="container auth-container">
+        <div class="auth-logo">
+            <img src="/data/Images/logo0.png" alt="ByteMart">
+        </div>
+        <h1>Welcome Back</h1>
+        <p class="auth-subtitle">Log in to your account</p>
+        
+        <form id="form" class="auth-form">
+            <div class="input-group">
+                <label for="Email">Email</label>
+                <input type="email" id="Email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="input-group">
+                <label for="Password">Password</label>
+                <input type="password" id="Password" placeholder="********" required />
+            </div>
+
+            <button id="login" type="submit" class="btn-primary">Login</button>
+        </form>
+
+        <div class="auth-divider">
+            <span>or</span>
+        </div>
+
+        <button onclick="window.location.href = 'signup.html'" id="signup" class="btn-secondary">
+            Create an Account
+        </button>
+    </div>
+
+    <script src="/js/models.js"></script>
+    <script src="/js/toast.js"></script>
+    <script src="/js/auth.js"></script>
+</body>
+
+</html>
